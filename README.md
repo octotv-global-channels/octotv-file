@@ -23,6 +23,30 @@ Or download [`octotv-file.octotv`](https://github.com/octotv-global-channels/oct
 
 ---
 
+## Compatible Player — OctoTV (macOS · Android · iOS · Chrome & Firefox)
+
+<p align="center">
+  <a href="https://octopuson.com/en/octotv">
+    <img src="./assets/octotv-preview.jpg" alt="OctoTV — Live World TV & .octotv Player on macOS, Android, iOS, Chrome and Firefox" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://octopuson.com/en/octotv">
+    <img src="https://img.shields.io/badge/Free%20Download-OctoTV%20(macOS%20%7C%20Android%20%7C%20iOS%20%7C%20Browser)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="Free Download OctoTV" />
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://octopuson.com/en/octotv">⬇ Free Download OctoTV (English)</a></strong>
+  &nbsp;·&nbsp;
+  <strong><a href="https://octopuson.com/tr/octotv">⬇ OctoTV Ücretsiz İndir (Türkçe)</a></strong>
+</p>
+
+Native `.octotv` v2 support with automatic **72-category browsing**, interactive **3D World Globe Atlas**, **DVR timeshift rewind**, **Multiview (`1×1 / 2×1 / 2×2`)**, **EPG guide**, and **Picture-in-Picture**. Also compatible with any JSON / IPTV parser that supports the open `octotv-catalog` v2 format.
+
+---
+
 ## What's Inside `octotv-file.octotv`
 
 | Metric | Details |
@@ -36,27 +60,18 @@ Or download [`octotv-file.octotv`](https://github.com/octotv-global-channels/oct
 
 ---
 
-## Compatible Players / Uyumlu Oynatıcılar
-
-This open `octotv-file` pack is designed to work seamlessly with modern cross-platform Free-to-Air TV & IPTV players:
-
-- **[OctoTV](https://octopuson.com/en/octotv)** *(macOS, Android, iOS, Chrome & Firefox Extension)* — Native `.octotv` v2 support with automatic 72-category browsing, 3D World Globe Atlas, DVR timeshift rewind, multi-view (`1×1 / 2×1 / 2×2`), EPG guide, and Picture-in-Picture. ([Türkçe sayfa →](https://octopuson.com/tr/octotv))
-- Any JSON / IPTV developer tool or parser that reads the open `octotv-catalog` v2 schema documented below.
-
-### How to Load in 3 Steps (English)
+## How to Load in 3 Steps (English)
 
 1. Copy the **Latest Release** URL above (or download `octotv-file.octotv`).
-2. Open **[OctoTV](https://octopuson.com/en/octotv)** on macOS, Android, iOS, or the Chrome/Firefox browser extension.
+2. Open **OctoTV** on macOS, Android, iOS, or the Chrome/Firefox browser extension.
 3. Paste the URL into the **Channel Pack / `.octotv` URL** field and click **Load** — or simply **drag & drop** `octotv-file.octotv` onto the OctoTV window.
-
----
 
 ## Türkçe Kurulum Rehberi (3 Adımda Hemen İzle)
 
 Bu açık kaynak **`octotv-file`** topluluk paketi; **216 ülkeden 27.255 herkese açık (şifresiz / Free-to-Air)** canlı TV kanalını **72 kategori ve alt kategori** (Spor → Futbol, Basketbol, Tenis, Olimpiyat, Formula 1/Motorsporları, Voleybol, Boks & MMA, Golf, Kış Sporları, Bisiklet, E-Spor vb.; ayrıca Haber, Sinema, Belgesel, Çocuk, Müzik) altında toplar.
 
 1. Yukarıdaki **Latest Release** bağlantısını kopyalayın (veya `octotv-file.octotv` dosyasını indirin).
-2. **[OctoTV](https://octopuson.com/tr/octotv)** uygulamasını (macOS, Android, iOS veya Chrome/Firefox eklentisi) açın.
+2. **OctoTV** uygulamasını (macOS, Android, iOS veya Chrome/Firefox eklentisi) açın.
 3. Bağlantıyı **Kanal Paketi / `.octotv` Adresi** kutusuna yapıştırıp **Yükle** deyin — ya da indirdiğiniz `octotv-file.octotv` dosyasını doğrudan OctoTV penceresine **sürükleyip bırakın**.
 
 ---
@@ -96,7 +111,7 @@ Bu açık kaynak **`octotv-file`** topluluk paketi; **216 ülkeden 27.255 herkes
 - **Are these channels free and legal to watch?**  
   This repository only indexes publicly accessible, unencrypted Free-to-Air (FTA) television streams published openly on the web. No paid, encrypted, or pirated broadcasts are included.
 - **Why do some channels show as geo-blocked?**  
-  Certain public broadcasters restrict their open streams to viewers within their home country. Compatible players like [OctoTV](https://octopuson.com/en/octotv) let you filter out geo-blocked streams with one click.
+  Certain public broadcasters restrict their open streams to viewers within their home country. Compatible players let you filter out geo-blocked streams with one click.
 - **How can I request removal of a channel or report a broken stream?**  
   See [DMCA.md](./DMCA.md) or open a [Channel Removal Issue](https://github.com/octotv-global-channels/octotv-file/issues/new?template=channel-removal.md).
 
