@@ -1,39 +1,39 @@
-# Open Global Live TV Channels (`.octotv`) — 27,000+ Public Free-to-Air Channels
+# octotv-file — Open Global Live TV Channels (`.octotv`, 27,000+ Public FTA Channels)
 
-[![Format](https://img.shields.io/badge/format-.octotv%20(JSON%20v2)-38E8FF?style=flat-square)](./open-channels.octotv)
-[![Channels](https://img.shields.io/badge/channels-27%2C255%20public%20FTA-22C55E?style=flat-square)](./open-channels.octotv)
-[![Countries](https://img.shields.io/badge/countries-216-6366F1?style=flat-square)](./open-channels.octotv)
-[![Categories](https://img.shields.io/badge/categories-72%20(15%20main%20%2B%2057%20sub)-F59E0B?style=flat-square)](./open-channels.octotv)
+[![Format](https://img.shields.io/badge/format-.octotv%20(JSON%20v2)-38E8FF?style=flat-square)](./octotv-file.octotv)
+[![Channels](https://img.shields.io/badge/channels-27%2C255%20public%20FTA-22C55E?style=flat-square)](./octotv-file.octotv)
+[![Countries](https://img.shields.io/badge/countries-216-6366F1?style=flat-square)](./octotv-file.octotv)
+[![Categories](https://img.shields.io/badge/categories-72%20(15%20main%20%2B%2057%20sub)-F59E0B?style=flat-square)](./octotv-file.octotv)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)](./LICENSE)
 
-An open, community-maintained directory of **27,255 publicly accessible Free-to-Air (FTA) live TV channels** across **216 countries** and **72 hierarchical categories & sub-categories**, packaged in the portable **`.octotv`** (JSON v2) channel pack format.
+An open, community-maintained **`octotv-file`** directory of **27,255 publicly accessible Free-to-Air (FTA) live TV channels** across **216 countries** and **72 hierarchical categories & sub-categories**, packaged in the portable **`.octotv`** (JSON v2) channel pack format.
 
 > **Disclaimer:** This repository does **not** host, re-stream, or redistribute any video or audio content. It indexes publicly available, unencrypted Free-to-Air broadcast URLs aggregated from open community directories (such as `iptv-org` and `Free-TV`). Paid, encrypted, or pirated streams are strictly prohibited. Broadcasters or rights holders can request immediate removal via [DMCA.md](./DMCA.md).
 
 ---
 
-## Direct `.octotv` Pack Links (Copy & Paste)
+## Direct `octotv-file` Download & Import Links (Copy & Paste)
 
 Paste **any** of the links below directly into your `.octotv`-compatible TV player:
 
 - **Latest Release (Fast CDN — Recommended):**
   ```text
-  https://github.com/octotv-global-channels/open-channels/releases/latest/download/open-channels.octotv
+  https://github.com/octotv-global-channels/octotv-file/releases/latest/download/octotv-file.octotv
   ```
 - **Direct Raw GitHub URL:**
   ```text
-  https://raw.githubusercontent.com/octotv-global-channels/open-channels/main/open-channels.octotv
+  https://raw.githubusercontent.com/octotv-global-channels/octotv-file/main/octotv-file.octotv
   ```
 - **GitHub File Page (auto-converted to Raw in OctoTV):**
   ```text
-  https://github.com/octotv-global-channels/open-channels/blob/main/open-channels.octotv
+  https://github.com/octotv-global-channels/octotv-file/blob/main/octotv-file.octotv
   ```
 
-Or download [`open-channels.octotv`](https://github.com/octotv-global-channels/open-channels/releases/latest/download/open-channels.octotv) directly to your computer or phone and open / drag-and-drop it into your player.
+Or download [`octotv-file.octotv`](https://github.com/octotv-global-channels/octotv-file/releases/latest/download/octotv-file.octotv) directly to your computer or phone and open / drag-and-drop it into your player.
 
 ---
 
-## What's Inside This Pack
+## What's Inside `octotv-file.octotv`
 
 | Metric | Details |
 |---|---|
@@ -48,26 +48,26 @@ Or download [`open-channels.octotv`](https://github.com/octotv-global-channels/o
 
 ## Compatible Players / Uyumlu Oynatıcılar
 
-This open `.octotv` pack is designed to work seamlessly with modern cross-platform Free-to-Air TV & IPTV players:
+This open `octotv-file` pack is designed to work seamlessly with modern cross-platform Free-to-Air TV & IPTV players:
 
 - **[OctoTV](https://octopuson.com/en/octotv)** *(macOS, Android, iOS, Chrome & Firefox Extension)* — Native `.octotv` v2 support with automatic 72-category browsing, 3D World Globe Atlas, DVR timeshift rewind, multi-view (`1×1 / 2×1 / 2×2`), EPG guide, Picture-in-Picture, and automatic GitHub Raw link detection. ([Türkçe sayfa →](https://octopuson.com/tr/octotv))
 - Any JSON / IPTV developer tool or parser that reads the open `octotv-catalog` v2 schema documented below.
 
 ### How to Load in 3 Steps (English)
 
-1. Copy the **Latest Release** or **Raw** URL above (or download `open-channels.octotv`).
+1. Copy the **Latest Release** or **Raw** URL above (or download `octotv-file.octotv`).
 2. Open **[OctoTV](https://octopuson.com/en/octotv)** on macOS, Android, iOS, or the Chrome/Firefox browser extension.
-3. Paste the URL into the **Channel Pack / `.octotv` URL** field and click **Load** — or simply **drag & drop** `open-channels.octotv` onto the OctoTV window.
+3. Paste the URL into the **Channel Pack / `.octotv` URL** field and click **Load** — or simply **drag & drop** `octotv-file.octotv` onto the OctoTV window.
 
 ---
 
 ## Türkçe Kurulum Rehberi (3 Adımda Hemen İzle)
 
-Bu açık kaynak topluluk paketi; **216 ülkeden 27.255 herkese açık (şifresiz / Free-to-Air)** canlı TV kanalını **72 kategori ve alt kategori** (Spor → Futbol, Basketbol, Tenis, Olimpiyat, Formula 1/Motorsporları, Voleybol, Boks & MMA, Golf, Kış Sporları, Bisiklet, E-Spor vb.; ayrıca Haber, Sinema, Belgesel, Çocuk, Müzik) altında toplar.
+Bu açık kaynak **`octotv-file`** topluluk paketi; **216 ülkeden 27.255 herkese açık (şifresiz / Free-to-Air)** canlı TV kanalını **72 kategori ve alt kategori** (Spor → Futbol, Basketbol, Tenis, Olimpiyat, Formula 1/Motorsporları, Voleybol, Boks & MMA, Golf, Kış Sporları, Bisiklet, E-Spor vb.; ayrıca Haber, Sinema, Belgesel, Çocuk, Müzik) altında toplar.
 
-1. Yukarıdaki **Latest Release** veya **Raw** `.octotv` bağlantısını kopyalayın (veya `open-channels.octotv` dosyasını bilgisayarınıza/telefonunuza indirin).
+1. Yukarıdaki **Latest Release** veya **Raw** `.octotv` bağlantısını kopyalayın (veya `octotv-file.octotv` dosyasını bilgisayarınıza/telefonunuza indirin).
 2. **[OctoTV](https://octopuson.com/tr/octotv)** uygulamasını (macOS, Android, iOS veya Chrome/Firefox eklentisi) açın.
-3. Bağlantıyı **Kanal Paketi / `.octotv` Adresi** kutusuna yapıştırıp **Yükle** deyin — ya da indirdiğiniz `open-channels.octotv` dosyasını doğrudan OctoTV penceresine **sürükleyip bırakın**.
+3. Bağlantıyı **Kanal Paketi / `.octotv` Adresi** kutusuna yapıştırıp **Yükle** deyin — ya da indirdiğiniz `octotv-file.octotv` dosyasını doğrudan OctoTV penceresine **sürükleyip bırakın**.
 
 ---
 
@@ -101,14 +101,14 @@ Bu açık kaynak topluluk paketi; **216 ülkeden 27.255 herkese açık (şifresi
 
 ## Frequently Asked Questions (FAQ)
 
-- **What is a `.octotv` file?**  
+- **What is an `octotv-file` (`.octotv`)?**  
   A portable JSON v2 channel directory file containing public Free-to-Air TV stream metadata, country mappings, logos, failover mirrors, and hierarchical categories.
 - **Are these channels free and legal to watch?**  
   This repository only indexes publicly accessible, unencrypted Free-to-Air (FTA) television streams published openly on the web. No paid, encrypted, or pirated broadcasts are included.
 - **Why do some channels show as geo-blocked?**  
   Certain public broadcasters restrict their open streams to viewers within their home country. Compatible players like [OctoTV](https://octopuson.com/en/octotv) let you filter out geo-blocked streams with one click.
 - **How can I request removal of a channel or report a broken stream?**  
-  See [DMCA.md](./DMCA.md) or open a [Channel Removal Issue](https://github.com/octotv-global-channels/open-channels/issues/new?template=channel-removal.md).
+  See [DMCA.md](./DMCA.md) or open a [Channel Removal Issue](https://github.com/octotv-global-channels/octotv-file/issues/new?template=channel-removal.md).
 
 ---
 
